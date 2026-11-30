@@ -1,16 +1,83 @@
 ! Seanpm2001 DRM Blocklist
-! Blocklist: Blocklist: Sites that produce DRM
+! Blocklist: Blocklist: Sites that promote DRM
+! /Seanpm2001/DRM-Blocklist/Blocklist/Sites-that-promote-DRM/Sites-that-promote-DRM-uBlock-Origin.txt
 ! Language: Adblock Filter List
-! Links: 5
+! Links: 16 (0 links are commented out, and 0 links is dead)
 ! License: UNLICENSE
-! Sites that produce DRM
-! WideVine
-https://widevine.com
+! Version 3 - 2026, Sunday, November 29th at 06:27 pm NPST (2026, Sunday, November 29th at 06:27 pm PST)
+! Authors: @seanp2001
+! List is now in A-Z order (the first letter preceding the www. or the https:// (if there is no www))
+! Syntax mode: FORTRAN-95/Adblock Filter List (for best syntax highlighting)
+! Flags added in V3 to showcase the lack of diversity in country of origin, and to point out services to avoid for boycotters (just avoid them all)
+
+! United States: 4
+! Needs research: 9
+
+! Link status
+! Live: 16
+! Commented out: 0
+! Dead: 0
+
+! Record labels
+
+! RIAA
+! Owner: 🇺🇸 Recording Industry Association of America (RIAA)
+https://www.riaa.com
+
+! Film studios
+
+! MPA
+! Owner: 🇺🇸 Motion Picture Association of America (MPAA)
+https://www.motionpictures.org
+
+! Journalism
+
+! Digital Guardian
+! Owner: ...
+https://www.digitalguardian.com
+
+! Digital Guardian
+! Owner: ...
+https://www.businessinsider.com
+
+! Digital Guardian
+! Owner: ...
+https://www.digitaltrends.com
+
+! Blogs
+
+! HowToGeek
+! Owner: ...
+https://www.howtogeek.com
+
+! G2
+! Owner: ...
+https://www.g2.com
+
+! Uncategorized
+
 ! Adobe
-https://www.adobe.com
-! FairPlay
-https://www.apple.com
-! Valve Anti-Cheat
-https://store.steampowered.com
-! Denuvo
-https://irdeto.com
+! Owner: 🇺🇸 Adobe Incorporated
+https://business.adobe.com
+
+! Blu-Ray
+! Owner: 🇺🇸 Blu-ray Disc Association
+https://www.blu-ray.com/
+https://us.blu-raydisc.com/
+https://forum.blu-ray.com/
+
+! GRUV
+! Owner: ...
+https://www.gruv.com/
+
+! Blu-Ray Cinema
+! Owner: ...
+https://www.blu-raycinema.com/
+
+! Blu-Ray Mania
+! Owner: ...
+https://bluraymania.com/en/
+
+! Movies Unlimited
+! Owner: ...
+https://www.moviesunlimited.com/
