@@ -64,6 +64,7 @@ The project was further updated on 2026, August 22nd. Documentation has improved
 - [`V2026.08.26`](https://github.com/seanpm2001/Seanpm2001-DRM-Blocklist/releases/tag/V2026.08.26/)
 - [`V2026.08.27`](https://github.com/seanpm2001/Seanpm2001-DRM-Blocklist/releases/tag/V2026.08.27/)
 - [`V2026.08.28`](https://github.com/seanpm2001/Seanpm2001-DRM-Blocklist/releases/tag/V2026.08.28/)
+- [`V2026.11.29`](https://github.com/seanpm2001/Seanpm2001-DRM-Blocklist/releases/tag/V2026.11.29/)
 
 </details> <!-- End of releases !-->
 
@@ -95,7 +96,7 @@ This project does not accept contributions made using any "AI" assistant. Any pu
 
 <details open><summary><p><b>Click/tap here to expand/collapse the blocklist stats section</b></p></summary>
 
-Statistics for the DRM blocklists.
+Statistics for the DRM blocklists (last updated: 2026, Sunday, November 29th at 06:30 pm NPST (2026, Sunday, November 29thy at 06:30 pm PST)
 
 ---
 
@@ -103,17 +104,17 @@ Statistics for the DRM blocklists.
 
 | List | Working links | Hidden links (commented out) | Dead links | Total links | Complete total | Last checked |
 |------|---------------|------------------------------|------------|-------------|----------------|--------------|
-| DRM-Blocklist/Anti-blocklist/Sites-that-stand-against-DRM | 5 | 0 | 0 | 5 | 5 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-produce-DRM | 17 | 0 | 0 | 17 | 22 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-promote-DRM | 5 | 0 | 0 | 5 | 27 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-use-DRM | 102 | 1 | 1 | 104 | 131 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-used-to-produce-DRM | 0 | 0 | 0 | 0 | 131 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-used-to-promote-DRM | 0 | 0 | 0 | 0 | 131 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-used-to-stand-against-DRM | 1 | 0 | 0 | 0 | 132 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-used-to-use-DRM | 0 | 0 | 0 | 0 | 132 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-used-to-use-EME-Light-DRM | 0 | 0 | 0 | 0 | 132 | 2026, August 28th |
-| DRM-Blocklist/Blocklist/Sites-that-use-EME-Light-DRM | 10 | 0 | 0 | 10 | 142 | 2026, August 28th |
-| DRM-Blocklist/All blocklists | 140 | 1 | 1 | 142 | 142 | 2026, August 28th |
+| DRM-Blocklist/Anti-blocklist/Sites-that-stand-against-DRM | 5 | 0 | 0 | 5 | 5 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-produce-DRM | 17 | 0 | 0 | 17 | 22 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-promote-DRM | 16 | 0 | 0 | 16 | 38 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-use-DRM | 126 | 1 | 4 | 131 | 164 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-used-to-produce-DRM | 0 | 0 | 0 | 0 | 164 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-used-to-promote-DRM | 0 | 0 | 0 | 0 | 164 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-used-to-stand-against-DRM | 1 | 0 | 0 | 0 | 165 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-used-to-use-DRM | 0 | 0 | 0 | 0 | 165 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-used-to-use-EME-Light-DRM | 0 | 0 | 0 | 0 | 165 | 2026, November 29th |
+| DRM-Blocklist/Blocklist/Sites-that-use-EME-Light-DRM | 10 | 0 | 0 | 10 | 175 | 2026, November 29th |
+| DRM-Blocklist/All blocklists | 170 | 1 | 4 | 175 | 175 | 2026, November 29th |
 
 </details> <!-- End of blocklist table !-->
 
@@ -256,6 +257,7 @@ Individual source code was removed from this README on 2024 April 21st. It can n
 - 2026.08.26 - New documentation work was done, more links were added to the blocklist.
 - 2026.08.27 - New documentation work was done, a lot of links were added to the blocklist.
 - 2026.08.28 - New documentation work was done, a record amount of links were added to the blocklist.
+- 2026.11.29 - After the previous update, I took a break, due to high negative load, but then lost control of my schedule afterwards. I have added in many links I have come across in the time since, and installed them into the blocklist. On some blocklists, the lists are now sorted by owners (A-Z) and the owner of the domain, and their country of origin is now included. Unsurpisingly, the vast majority of the owners are located in the United States, mostly in California, with only 5 countries in total, and only a handful of companies controlling almost all DRM-based media (just as DRM was designed for) This was a long overdue update.
 
 </details> <!-- End of major updates section !-->
 
@@ -598,7 +600,7 @@ As far as I am aware, blocklists do not "infringe on the Copyright" of streaming
 
 <details open><summary><p><b>Click/tap here to expand/collapse the file info section</b></p></summary>
 
-- **File version:** `16 (2026, Friday, August 28th at 05:12 pm PST)`
+- **File version:** `17 (2026, Sunday, November 29th at 06:30 pm NPST (2026, Sunday, November 29th at 06:30 pm PST)`
 
 </details> <!-- End of file info section !-->
 
@@ -952,6 +954,28 @@ This version was created by [:octocat: @seanpm2001](https://github.com/seanpm200
 - [x] No other changes in version 16
 
 </details> <!-- End of V16 file history entry !-->
+
+---
+
+## Version 17 (2026, Sunday, November 29th at 06:30 pm NPST (2026, Sunday, November 29th at 06:30 pm PST)
+
+<details><summary><p><b>Click/tap here to expand/collapse the file history entry for version 17</b></p></summary>
+
+This version was created by [:octocat: @seanpm2001](https://github.com/seanpm2001/)
+
+> **Note** _A long overdue update, with data gathered between 2026, August 29th and 2026, November 29th._
+
+> Changes
+
+- [x] Updated the `Blocklist statistics` section
+- [x] Updated the `Releases` section
+- [x] Updated the `Major updates` section
+- [x] Updated the `File info` section
+- [x] Updated the `File history` section
+- - [x] Added a file history entry for version 17
+- [x] No other changes in version 17
+
+</details> <!-- End of V17 file history entry !-->
 
 ---
 
