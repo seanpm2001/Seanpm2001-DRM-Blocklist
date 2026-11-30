@@ -2,134 +2,374 @@
 ! Blocklist: Blocklist: Sites that use DRM
 ! /Seanpm2001/DRM-Blocklist/Blocklist/Sites-that-use-DRM/Sites-that-use-DRM-uBlock-Origin.txt
 ! Language: Adblock Filter List
-! Links: 102 to 104 (1 link is commented out, and 1 link is dead)
+! Links: 126 to 131 (1 link is commented out, and 4 links is dead)
 ! License: UNLICENSE
-! Version 8 - 2026, Friday, August 28th at 05:01 pm PST
+! Version 9 - 2026, Sunday, November 29th at 06:25 pm NPST (2026, Sunday, November 29th at 06:25 pm PST)
 ! Authors: @seanp2001
 ! List is now in A-Z order (the first letter preceding the www. or the https:// (if there is no www))
 ! Syntax mode: FORTRAN-95/Adblock Filter List (for best syntax highlighting)
+! Flags added in V9 to showcase the lack of diversity in country of origin, and to point out services to avoid for boycotters (just avoid them all)
+
+! United States: 49
+! Great Britain: 4
+! Japan: 4
+! Saudi Arabia: 1
+! South Korea: 1
+! Sweden: 1
+! Unknown: 1
+
+! Link status
+! Live: 126
+! Commented out: 1
+! Dead: 4
 
 ! Sites that use DRM
+
 ! Video/Movie/TV Streaming services
-https://app.plex.tv
-https://www.apps.disneyplus.com
-https://athome.fandango.com/content/account/login?type=sign_in
-https://auth.max.com
+
+! Acorn
+! Owner: 🇬🇧 AMC Global Media
+https://acorn.tv/
+https://signup.acorn.tv/signin.jsp
+https://join.acorn.tv/
+https://au.acorn.tv/
+https://store.acorn.tv/
+https://account.acorn.tv/
+https://support.acorn.tv/kb/en
+https://uk.acorn.tv/
+
+! BritBox
+! Owner: 🇬🇧 British Broadcasting Corporation (BBC)
 https://www.britbox.com
+
+! CrunchyRoll
+! Owner: 🇯🇵 Sony Group Corporation
 https://www.crunchyroll.com
-https://customer.xfinity.com/
-https://disney.com
-https://www.disneyplus.com
-https://www.espn.com
-https://www.fandango.com/movie-news/vudu-is-becoming-fandango-at-home-755026
-https://flixhouse.com/
-https://www.hbo.com
-https://help.disneyplus.com
-https://help.hulu.com
-https://www.hidive.com
-https://www.hulu.com
-https://link.tubi.tv
-https://login.xfinity.com/
-https://www.max.com
-https://movies.youtube.com
-https://my.roku.com/
-https://my.vudu.com/castReceiver/index.html?launch-source=app-icon
-https://www.netflix.com
-https://news.hidive.com/
-https://ondisneyplus.disney.com
-https://www.paramountplus.com/
-https://www.peacocktv.com
-https://www.plex.tv
-https://plus.espn.com
-https://pluto.tv
 https://sso.crunchyroll.com
-https://therokuchannel.roku.com/
-https://tv.youtube.com
-https://tubitv.com
-https://www.vudu.com/
-https://watch.plex.tv
-https://watch.spectrum.net/livetv
+
+! DirecTV
+! Owner: 🇺🇸 TPG Incorporated (private equity company)
+
+https://www.directv.com/
+https://godirectv.com/
+https://www.directvonline.com/channels/
+https://get.directv.com/
+https://www.usdirect.com/
+https://www.directvplans.com/
+https://stream.directv.com/
+
+! Disney
+! Owner: 🇺🇸 The Walt Disney Company
+https://disney.com
+
+! Disney Plus
+! Owner: 🇺🇸 The Walt Disney Company
+https://www.apps.disneyplus.com
+https://www.disneyplus.com
+https://help.disneyplus.com
+https://ondisneyplus.disney.com
+
+! Dove Channel
+! Owner: 🇺🇸 Cineverse Corporation
+http://www.dovechannel.com/
+https://explore.dovechannel.com/
+
+! ESPN
+! Owner: 🇺🇸 The Walt Disney Company
+https://www.espn.com
+https://plus.espn.com
+
+! Fandango
+! Owner: 🇺🇸 Versant
+https://athome.fandango.com/
+https://www.fandango.com/
+
+! FlixHouse
+! Owner: 🇺🇸 FlixHouse LLC
+https://flixhouse.com/
+
+! HBO
+! Owner: 🇺🇸 SkyDance
+https://www.hbo.com
+
+! Hulu
+! Owner: 🇺🇸 The Walt Disney Company
+https://help.hulu.com
+https://www.hulu.com
+
+! HiDive
+! Owner: 🇬🇧 AMC Global Media
+https://www.hidive.com
+https://news.hidive.com/
 https://welcome.hidive.com/
+
+! MAX HBO
+! Owner: 🇺🇸 SkyDance
+https://auth.max.com
+
+! MAX
+! Owner: 🇺🇸 SkyDance
+! Domain could be seized by Russia, should HBO abandon it (Russia has a mass surveillance program called Max)
+https://www.max.com
+
+! Netflix
+! Owner: 🇺🇸 Netflix Incorporated
+https://www.netflix.com
+
+! Paramount+
+! Owner: 🇺🇸 SkyDance
+https://www.paramountplus.com/
+
+! Peacock
+! Owner: 🇺🇸 Comcast
+https://www.peacocktv.com
+
+! Philo
+! Owner: 🇺🇸 Philo
+https://www.philo.com/
+https://help.philo.com/
+https://tv.philo.com/
+https://learn.philo.com/
+https://status.philo.com/
+
+! Plex
+! Owner: 🇺🇸 Plex Incorporated
+https://app.plex.tv
+https://www.plex.tv
+https://watch.plex.tv
+
+! Pluto
+! Owner: 🇺🇸 SkyDance
+https://pluto.tv
+
+! Roku
+! Owner: 🇺🇸 Fox Corporation (not to be confused with 20th century Fox, which is owned by the Walt Disney Company)
+https://www.roku.com/
+https://my.roku.com/
+https://therokuchannel.roku.com/
+
+! Samsung TV
+! Owner: 🇰🇷 Samsung Group
+https://www.samsungtvplus.com/
+https://open.samsungtvplus.com/
+
+! Simpsons World [DEFUNCT]
+! Owner: 🇺🇸 20th Century Fox
+! Dead links (WE WON!)
+http://www.simpsonsworld.com/
+
+! Spectrum
+! Owner: 🇺🇸 Charter Communications
+https://watch.spectrum.net/livetv
+https://www.spectrum.net/
+
+! Tubi
+! Owner: 🇺🇸 Fox Corporation (not to be confused with 20th century Fox, which is owned by the Walt Disney Company)
+https://link.tubi.tv
+https://tubitv.com
+
+! Vudu [DEFUNCT]
+! Owner: 🇺🇸 Vudu (defunct)
+! Dead links (WE WON!)
+https://my.vudu.com/
+https://www.vudu.com/
 https://www-v6.vudu.com/
+
+! XFinity
+! Owner: 🇺🇸 Comcast
+https://customer.xfinity.com/
+https://login.xfinity.com/
 http://xfinity.com/
+
+! YouTube Movies
+! Owner: 🇺🇸 Alphabet Inc (Google)
+https://movies.youtube.com
+
+! YouTube TV
+! Owner: 🇺🇸 Alphabet Inc (Google)
+https://tv.youtube.com
+
 ! Video live streaming
+
+! Twitch.tv
+! Owner: 🇺🇸 Amazon LLC
 http://app.twitch.tv/
 https://go.twitch.tv/twitch
 https://www.twitch.tv/
+
 ! Music streaming services
-https://account.bandcamp.com/
-https://bandcamp.com/
-https://bandcampforartists.bandcamp.com/
-https://care.siriusxm.com/
-https://companybeta.siriusxm.com/
-https://desktop.bandcamp.com/
-https://home.bandcamp.com/
-https://www.iheart.com/
-https://www.iheartmedia.com/
-https://www.last.fm/
+
+! Amazon Music
+! Owner: 🇺🇸 Amazon LLC
 https://music.amazon.com.au/
 https://music.amazon.ca/
 https://music.amazon.co.uk/
+
+! Apple Music
+! Owner: 🇺🇸 Apple LLC
 https://music.apple.com/us/
-https://music.youtube.com/
+
+! Bandcamp
+! Owner: 🇺🇸 Songtradr
+https://account.bandcamp.com/
+https://bandcamp.com/
+https://bandcampforartists.bandcamp.com/
+https://desktop.bandcamp.com/
+https://home.bandcamp.com/
+https://start.bandcamp.com/
+
+! iHeart Radio
+! Owner: 🇺🇸 iHeartMedia Incorporated
+https://www.iheart.com/
+https://www.iheartmedia.com/
+
+! LastFM
+! Owner: No owner (🇬🇧 "Independent")
+https://www.last.fm/
+
+! MySpace
+! Owner: 🇺🇸 Viant Technology LLC
 https://myspace.com/
+
+! Napster
+! Owner: 🇺🇸 Infinite Reality ("AI" company)
+! Ironic, it was taken down for "piracy" (file sharing) but then acquired by an "AI" company, which gets all of its content through Copyright Infringement (web scraping)
 https:/www.napster.com/
-https://open.spotify.com/
+
+! Pandora
+! Owner: 🇺🇸 Sirius XM Holdings Incorporated
 https://pandora.app.link/
 https://www.pandora.com/
-https://player.siriusxm.com/
-https://portal.siriusxm.com/
-https://www.roku.com/
+
+! SiriusXM
+! Owner: 🇺🇸 Sirius XM Holdings Incorporated
+https://care.siriusxm.com/
+https://companybeta.siriusxm.com/
 https://shop.siriusxm.ca/
 http://www.sirius.com/
 https://www.siriusxm.ca/
 https://www.siriusxm.com/
+https://player.siriusxm.com/
+https://portal.siriusxm.com/
+
+! Spotify
+! Owner: 🇸🇪 Spotify AB
+https://open.spotify.com/
 https://www.spotify.com/
-https://start.bandcamp.com/
+
+! Tidal
+! Owner: 🇺🇸 Block Incorporated
 https://tidal.com/
+
+! TuneIn
+! Owner: 🇺🇸 TuneIn Holdings, Incorporated
 https://tunein.com/
+
+! YouTube Music
+! Owner: 🇺🇸 Alphabet Inc (Google LLC)
+https://music.youtube.com/
+
 ! Video sharing sites
+
+! YouTube
+! Owner: 🇺🇸 Alphabet Inc (Google LLC)
 https://www.youtube.com
+
+! YouTube Kids
+! Owner: 🇺🇸 Alphabet Inc (Google LLC)
 https://www.youtubekids.com
+
 ! Wiki sites
+
+! Fandom
+! Owner: 🇺🇸 TPG Incorporated (private equity company)
 https://www.fandom.com
+
 ! Digital storefronts
+
+! Apple
+! Owner: 🇺🇸 Apple Incorporated
 https://www.apple.com
+
+! iTunes
+! Owner: 🇺🇸 Apple Incorporated
 https://www.apple.com/itunes
+
+! Nintendo
+! Owner: 🇯🇵 Nintendo Company LTD
 https://ec.nintendo.com/
-https://www.playstation.com/
-https://steamcommunity.com
 https://store.nintendo.com/
-https://store.steampowered.com
-! Video game DRM
 https://my.nintendo.com/
 https://play.nintendo.com/
+
+! PlayStation
+! Owner: 🇯🇵 Sony
+https://www.playstation.com/
+
+! Steam
+! Owner: 🇺🇸 Valve Corporation
+https://steamcommunity.com
+https://store.steampowered.com
+
+! Video game DRM
+
+! XBOX
+! Owner: 🇺🇸 Microsoft Corporation
 https://play.xbox.com/
-https://sega.dsidrm.com/
 https://www.xbox.com/
+
+! SEGA
+! Owner: 🇯🇵 SEGA Corporation
+https://sega.dsidrm.com/
+
 ! Archive sites
 ! How would I go about blocking ONLY the `Stream-only` Internet Archive pages?
 ! The Internet Archive is great, but unfortunately, a growing number of entries on the site contain DRM. They usually go by the category `Stream-only`
 ! Blocking the links individually would be too hard, is there some way the `stream-only` entries can be blocked.
 ! https://archive.org
 ! Other social media
+
+! Reddit
+! Owner: 🇺🇸 Reddit Incorporated
 https://www.reddit.com
+
+! Twitter/X
+! Owner: 🇺🇸 XAI (Elon Musk)
 https://www.twitter.com
 https://www.x.com
+
 ! Activation servers
+
+! EA
+! Owner: 🇸🇦 Public Investment Fund
 https://activate.ea.com
-https://activate.microsoft.com
 https://www.ea.com/redeem
+
+! Microsoft
+! Owner: 🇺🇸 Microsoft Corporation
+https://activate.microsoft.com
+
 ! DRM Checking
+
+! DRMSense
+! Owner: 🇦🇦 Unknown
 https://drmsense.netlify.app/
+
 ! Book sites
+
+! Barnes and Noble
+! Owner: 🇺🇸 Barnes & Noble Booksellers
 https://www.barnesandnoble.com/
 https://barnessnoble.com/
 https://getnook.net/
 https://nook.barnesandnoble.com/
 http://www.nook.com/
-! Dead links (WE WON!)
-http://www.simpsonsworld.com/
+
+! News sites
+
+! Sky News
+! Owner: 🇺🇸 Comcast
+https://news.sky.com/
 
 !Notes
 ! needs research
